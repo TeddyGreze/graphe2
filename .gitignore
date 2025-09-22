@@ -1,0 +1,27 @@
+# Windows / éditeurs
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# Node
+node_modules/
+dist/
+build/
+
+# PHP
+vendor/
+
+# Python
+__pycache__/
+*.pyc
+
+# Java
+target/
+*.class
+
+# Secrets
+.env
+.env.*
